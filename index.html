@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Newish</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Newish</h1>
+    <p>Compare what a designer piece costs new and pre-owned, with shipping included. Click a piece to see every store.</p>
+  </header>
+
+  <main>
+    <form id="filters">
+      <label>Designer
+        <select id="designer"><option value="">All</option></select>
+      </label>
+      <label>Type
+        <select id="category"><option value="">All</option></select>
+      </label>
+      <label>Condition
+        <select id="condition">
+          <option value="">New or pre-owned</option>
+          <option value="new">New</option>
+          <option value="used">Pre-owned</option>
+        </select>
+      </label>
+      <label>Max total ($)
+        <input id="maxPrice" type="number" min="0" step="50" placeholder="Any">
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="savings">Biggest savings</option>
+          <option value="low">Price, low to high</option>
+          <option value="high">Price, high to low</option>
+        </select>
+      </label>
+      <button type="reset">Clear</button>
+    </form>
+
+    <p id="count" aria-live="polite"></p>
+    <div id="results"></div>
+  </main>
+
+  <footer>
+    <h2>What counts as a good deal?</h2>
+    <p>It depends on the condition. A pre-owned piece in excellent shape should be at least 25% cheaper than the lowest new price. For good condition I look for 35%, and for fair condition 50%.</p>
+    <p>This is a prototype. The designers, stores and prices are all made up.</p>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
